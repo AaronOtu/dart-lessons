@@ -1,0 +1,46 @@
+## Data Structures ##
+
+data structures refers to ways of organizing,storing and managing data 
+so that they can be used efficiently by a computer program
+
+## Types of Data Structures ##
+1.Arrays/List
+2.Stack
+3.Queue
+4.Linked List
+5.Tree
+6.Graph
+7.Hash Table
+
+
+## Algorithms ##
+An algorithm is a set of instructions that tells a computer how to solve 
+a specific task
+
+## Types of Algorithms ##
+1.Searching Algorithms
+2.Sorting Algorithms
+3.Recursive Algorithms
+4.Graph Algorithms
+5.Dynamic Programming
+6.Divide & Conquer
+
+
+##Time Complexity##
+measures of how the running time of an algorithm increases in size
+of the input data
+
+1.O(1):Constant Time
+
+For search the value being searched is know 
+Doesn't matter the size or position of the data, it's Constant
+eg List number = [90,7,9,4,6]
+    number[1] = 90
+
+2.O(log n):Logarithmic Time
+This is in between the constant time 0(1) and 0(n) which is the linear
+It like constant but not exactly constant
+
+3. 0(n): Linear Time
+This a linear time complexity and the time grows with the increase in 
+size of the List
